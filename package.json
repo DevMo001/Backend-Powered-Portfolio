@@ -1,0 +1,33 @@
+{
+  "name": "portfolio-with-backend",
+  "version": "1.0.0",
+  "description": "Portfolio powered with backend to smoothly update projects",
+  "main": "server.js",
+  "module": "esnext",
+  "type": "module",
+  "scripts": {
+    "prod": "npx tsc && node dist/server.js",
+    "dev": "npx tsx watch src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevMo001/Backend-Powered-Portfolio.git"
+  },
+  "author": "DevMo001",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DevMo001/Backend-Powered-Portfolio/issues"
+  },
+  "homepage": "https://github.com/DevMo001/Backend-Powered-Portfolio#readme",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
